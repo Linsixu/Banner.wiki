@@ -21,7 +21,7 @@ cornerButtomRadius|Fillet Of Bottom Banner|Int|No
 
 if you want to change all corners of Banner，you must use set isNeedAllcorner and cornerAllRadius
 
-#### BaseDecoration Attribute
+#### PointBannerIndicator Attribute
 |AttributeName|Attribute-Function|Value|IsMustUse|
 | ------ | ------ | ------ | ------ |
 radius|circle Size|Int|Yes
