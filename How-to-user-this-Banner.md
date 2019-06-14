@@ -1,5 +1,6 @@
 #### Banner Attribute
 |AttributeName|Attribute-Function|Value|IsMustUse|
+| ------ | ------ | ------ | ------ |
 innerPaddingLeft|paddingLeft Of Decoration In Banner|Int|No
 innerPaddingRight|paddingRight Of Decoration In Banner|Int|No
 innerPaddingTop|paddingTop Of Decoration In Banner|Int|No
@@ -11,7 +12,8 @@ flipTime|viewPager auto flipTime|Int|No
 indicatorType|you select what is Decoration|emun|No
 
 #### Banner Shape Attribute
-AttributeName|Attribute-Function|Value|IsMustUse
+|AttributeName|Attribute-Function|Value|IsMustUse|
+| ------ | ------ | ------ | ------ |
 isNeedAllcorner|change Banner Shape|boolean|No
 cornerAllRadius|Fillet Of Banner|Int|No
 cornerTopRadius|Fillet Of Top Banner|Int|No
@@ -21,7 +23,8 @@ if you want to change all corners of Banner，you must use set isNeedAllcorner a
 
 #### BaseDecoration Attribute
 If you want to draw circlePoint Decoration
-AttributeName|Attribute-Function|Value|IsMustUse
+|AttributeName|Attribute-Function|Value|IsMustUse|
+| ------ | ------ | ------ | ------ |
 radius|circle Size|Int|Yes
 offset|spacing between the two|Int|Yes
 selectColorId|circlePoint is selected color|Color|Yes
@@ -30,7 +33,8 @@ circlePointGravity|circlePoint postion|enum|No
 
 #### TextAndPointIndicator Attribute
 If you want to draw circlePoint and Text Decoration
-AttributeName|Attribute-Function|Value|IsMustUse
+|AttributeName|Attribute-Function|Value|IsMustUse|
+| ------ | ------ | ------ | ------ |
 textSizeOfBanner|text size|Int|Yes
 textColorOfBanner|text color|Color|Yes
 
