@@ -22,7 +22,6 @@ cornerButtomRadius|Fillet Of Bottom Banner|Int|No
 if you want to change all corners of Banner，you must use set isNeedAllcorner and cornerAllRadius
 
 #### BaseDecoration Attribute
-If you want to draw circlePoint Decoration
 |AttributeName|Attribute-Function|Value|IsMustUse|
 | ------ | ------ | ------ | ------ |
 radius|circle Size|Int|Yes
@@ -31,13 +30,15 @@ selectColorId|circlePoint is selected color|Color|Yes
 unSelectColorId|circlePoint is unSelected color|Color|Yes
 circlePointGravity|circlePoint postion|enum|No
 
+If you want to draw circlePoint Decoration
+
 #### TextAndPointIndicator Attribute
-If you want to draw circlePoint and Text Decoration
 |AttributeName|Attribute-Function|Value|IsMustUse|
 | ------ | ------ | ------ | ------ |
 textSizeOfBanner|text size|Int|Yes
 textColorOfBanner|text color|Color|Yes
 
+If you want to draw circlePoint and Text Decoration
 
 
 
