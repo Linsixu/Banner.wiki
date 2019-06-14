@@ -7,7 +7,7 @@ innerPaddingTop|paddingTop Of Decoration In Banner|Int|No
 innerPaddingBottom|paddingBottom Of Decoration In Banner|Int|No
 aspectRadioWidth|width Of Decoration In Banner|enum|No
 aspectRadioHeight|height Of Decoration In Banner|enum|No
-textOfBannerBackground|background Of Decoration In Banner|drawable or Color|No
+textOfBannerBackground|background Of Decoration In Banner|drawable or color|No
 flipTime|viewPager auto flipTime|Int|No
 indicatorType|you select what is Decoration|emun|No
 
