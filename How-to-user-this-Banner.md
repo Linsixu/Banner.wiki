@@ -1,5 +1,5 @@
 #### Banner Attribute
-AttributeName|Attribute-Function|Value|IsMustUse
+|AttributeName|Attribute-Function|Value|IsMustUse|
 innerPaddingLeft|paddingLeft Of Decoration In Banner|Int|No
 innerPaddingRight|paddingRight Of Decoration In Banner|Int|No
 innerPaddingTop|paddingTop Of Decoration In Banner|Int|No
