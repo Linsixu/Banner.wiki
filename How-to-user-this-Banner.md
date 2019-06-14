@@ -44,7 +44,7 @@ If you want to draw circlePoint and Text Decoration
 ##### no use any Decoration
 I only want to viewpager
 
-![no_any_decoration](http://kan.027cgb.com/621947/Screenshot_2019-06-14-12-22-30-377_cn-magic-myself-banner.png)
+![no_any_decoration](http://kan.027cgb.com/621947/Screenshot_2019-06-14-12-32-58-112_cn-magic-myself-banner.png)
 
 ##### circlePoint Decoration
 I only use circlePoint Decoration
@@ -54,5 +54,5 @@ I only use circlePoint Decoration
 ##### circlePoint and text Decoration
 I want to show circlePoint and text in banner
 
-![circlePoint_text_demo](http://kan.027cgb.com/621947/Screenshot_2019-06-14-12-22-30-377_cn-magic-myself-banner.png)
+![circlePoint_text_demo](http://kan.027cgb.com/621947/Screenshot_2019-06-14-12-31-40-880_cn-magic-myself-banner.png)
 
